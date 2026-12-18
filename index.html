@@ -127,13 +127,16 @@
           <li>Pamja / tema</li>
           <li>Ora e njoftimeve ditore, nëse i aktivizon</li>
         </ul>
-        <p>Këto të dhëna mbeten në pajisje, përveçse kur sistemi operativ i bën backup sipas cilësimeve të tua.</p>
+        <p>Këto të dhëna ruhen në hapësirën e aplikacionit në pajisje (përfshirë bazën lokale SQLite/Drift). Ato nuk ngarkohen nga flakë. në një server të vetin në versionin 1.0.0.</p>
+
+        <h2>Siguria dhe mbrojtja e të dhënave</h2>
+        <p>Progresi dhe cilësimet ruhen në hapësirën private të aplikacionit në Android, e cila nuk është e hapur për aplikacione të tjera në përdorim normal. flakë. nuk përdor enkriptim shtesë të nivelit të aplikacionit për këtë bazë lokale dhe nuk pretendon mbrojtje absolute kundër aksesit fizik të pajisjes, root-it, ose mjeteve të sistemit. Mbrojtja praktike varet edhe nga cilësimet e sigurisë së pajisjes sate (p.sh. kyçja e ekranit).</p>
 
         <h2>Çfarë nuk mblidhet jashtë pajisjes</h2>
-        <p>Në versionin 1.0.0, aplikacioni nuk kërkon hyrje, nuk përfshin SDK analitike apo raportim aksidentesh që ngarkon të dhëna, nuk përdor ID reklamash, nuk përpunon pagesa dhe nuk ngarkon progresin e të nxënit në një server të flakë. (Nuk ka backend të flakë. në këtë version.)</p>
+        <p>Në versionin 1.0.0, aplikacioni nuk kërkon hyrje, nuk përfshin SDK analitike apo shërbime që raportojnë rrëzime/diagnostikë të aplikacionit drejt zhvilluesit, nuk përdor ID reklamash, nuk përpunon pagesa dhe nuk ngarkon progresin e të nxënit në një server të flakë. Nuk ka backend të flakë. në këtë version.</p>
 
         <h2>Rrjeti</h2>
-        <p>Përvoja e të nxënit është e menduar për përdorim <strong>offline</strong>, me përmbajtje të paketuar në aplikacion. Leja e internetit mund të jetë e pranishme vetëm në ndërtime zhvillimi (debug/profile).</p>
+        <p>Përvoja e të nxënit është e menduar për përdorim <strong>offline</strong>, me përmbajtje të paketuar në aplikacion. Manifesti kryesor i publikimit nuk kërkon leje interneti për mësimin. Nëse hap email për kontakt, kjo bëhet përmes aplikacionit të postës së pajisjes sate.</p>
 
         <h2>Lejet</h2>
         <ul>
@@ -142,16 +145,17 @@
         </ul>
 
         <h2>Palë të treta</h2>
-        <p>Nuk ka SDK të reklamave, të pagesave apo të analitikës në versionin 1.0.0. Bibliotekat kryesore (Flutter dhe komponentët lokalë) ekzekutohen në pajisje.</p>
+        <p>Nuk ka SDK të reklamave, të pagesave apo të analitikës në versionin 1.0.0. Bibliotekat kryesore (Flutter, Drift/SQLite, njoftime lokale dhe komponentë të lidhur) ekzekutohen në pajisje për funksionet e aplikacionit.</p>
 
         <h2>Ndarja dhe shitja e të dhënave</h2>
         <p>Ne nuk shesim të dhëna personale. Aplikacioni nuk ngarkon progresin tënd te flakë. në këtë version.</p>
 
         <h2>Ruajtja dhe fshirja</h2>
-        <p>Të dhënat lokale mbeten derisa të pastrosh hapësirën e aplikacionit ose ta çinstalosh. Çinstalimi zakonisht heq bazën lokale në Android.</p>
+        <p>Nëse pastrosh hapësirën e ruajtjes së aplikacionit ose e çinstalon flakë., progresi lokal në pajisje fshihet në përdorim tipik të Android. Megjithatë, kopjet rezervë (backup) të menaxhuara nga Android ose nga prodhuesi i pajisjes mund të mbeten ose të rivendosin të dhëna sipas cilësimeve të tua të sistemit — flakë. nuk i kontrollon ato kopje.</p>
 
-        <h2>Kontakt</h2>
+        <h2>Kontakt dhe korrespondenca e mbështetjes</h2>
         <p>Mbështetje dhe privatësi: <a href="mailto:flake.learn@gmail.com">flake.learn@gmail.com</a></p>
+        <p>Nëse na shkruan me dëshirë, mund të marrim adresën tënde të emailit, përmbajtjen e mesazhit dhe çdo informacion që ti zgjedh të përfshish (p.sh. model pajisjeje ose përshkrim problemi). Këtë korrespondencë e përdorim vetëm për t’iu përgjigjur kërkesës sate të mbështetjes ose privatësisë. Nuk e përdorim për reklama. Mesazhet ruhen sa kohë është e arsyeshme për të trajtuar kërkesën dhe për evidencë të komunikimit; nuk caktojmë një afat fiks publik të ruajtjes.</p>
 
         <h2>Ndryshimet</h2>
         <p>Mund ta përditësojmë këtë politikë. Data e përditësimit do të ndryshojë. Ndryshimet materiale do të pasqyrohen në këtë faqe dhe në Google Play sipas kërkesave.</p>
@@ -172,13 +176,16 @@
           <li>Theme / appearance</li>
           <li>Optional daily reminder time, if you enable notifications</li>
         </ul>
-        <p>This information stays on the device unless your operating system backs up app data according to your device settings.</p>
+        <p>This information is stored in the app’s on-device storage (including a local SQLite/Drift database). flakë. does not upload it to a flakë. server in version 1.0.0.</p>
+
+        <h2>Security and data protection</h2>
+        <p>Progress and settings are stored in the app’s private Android storage, which other apps cannot normally read. flakë. does not add an extra app-level encryption layer for this local database and does not claim absolute protection against physical device access, rooting, or system-level tools. Practical protection also depends on your device security settings (for example screen lock).</p>
 
         <h2>Information we do not collect off the device</h2>
-        <p>In version 1.0.0, the app does not require login, does not include analytics or crash-reporting SDKs that upload diagnostics, does not use advertising identifiers, does not process payments, and does not upload learning progress to a flakë. server (there is no flakë. backend in this release).</p>
+        <p>In version 1.0.0, the app does not require login, does not include analytics SDKs or services that report app crashes/diagnostics to the developer, does not use advertising identifiers, does not process payments, and does not upload learning progress to a flakë. server. There is no flakë. backend in this release.</p>
 
         <h2>Network communication</h2>
-        <p>The learning experience is designed to work <strong>offline</strong> with bundled curriculum. Internet permission may appear only in debug/profile development builds.</p>
+        <p>The learning experience is designed to work <strong>offline</strong> with bundled curriculum. The main release manifest does not require Internet permission for learning. If you open email to contact us, that happens through your device’s mail app.</p>
 
         <h2>Permissions</h2>
         <ul>
@@ -187,16 +194,17 @@
         </ul>
 
         <h2>Third parties</h2>
-        <p>No advertising, payment, or analytics SDKs are integrated in version 1.0.0. Core libraries (Flutter and on-device components) run locally.</p>
+        <p>No advertising, payment, or analytics SDKs are integrated in version 1.0.0. Core libraries (Flutter, Drift/SQLite, local notifications, and related on-device components) run on the device to power the app.</p>
 
         <h2>Sharing and sale</h2>
         <p>We do not sell personal data. The app does not upload your learning progress to flakë. in this release.</p>
 
         <h2>Retention and deletion</h2>
-        <p>Local data remains until you clear the app’s storage or uninstall the app. Uninstalling typically removes the local database on Android.</p>
+        <p>If you clear the app’s storage or uninstall flakë., local progress on the device is removed in typical Android use. However, Android-managed or device-vendor backups may retain or restore data according to your system settings — flakë. does not control those backups.</p>
 
-        <h2>Contact</h2>
+        <h2>Contact and support correspondence</h2>
         <p>Support and privacy: <a href="mailto:flake.learn@gmail.com">flake.learn@gmail.com</a></p>
+        <p>If you email us voluntarily, we may receive your email address, message content, and any details you choose to include (for example device model or a problem description). We use that correspondence only to respond to your support or privacy request. We do not use it for advertising. Messages are kept as long as reasonably needed to handle the request and keep a record of the exchange; we do not publish a fixed retention period.</p>
 
         <h2>Changes</h2>
         <p>We may update this policy. The last-updated date will change. Material changes will be reflected on this page and in Google Play as required.</p>
