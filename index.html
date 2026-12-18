@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Politika e privatësisë / Privacy Policy — flakë." />
+  <title>flakë. — Privatësia / Privacy</title>
+  <style>
+    :root {
+      --flame: #FF7433;
+      --ember: #FFCB80;
+      --bg: #F8F7F4;
+      --surface: #FFFFFF;
+      --text: #242020;
+      --muted: #615D60;
+      --dark: #141416;
+      --border: #E8E0DA;
+      --link: #A53C12;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem 0 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.25rem;
+    }
+    .mark { width: 56px; height: 56px; flex: 0 0 auto; }
+    .brand-block h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: -0.03em;
+      color: var(--dark);
+    }
+    .brand-block h1 span.dot { color: var(--flame); }
+    .tagline { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.95rem; }
+    .lang {
+      margin-left: auto;
+      display: flex;
+      gap: 0.5rem;
+    }
+    .lang a, .lang button {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font: inherit;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .lang a[aria-current="true"], .lang button[aria-current="true"] {
+      background: var(--flame);
+      border-color: var(--flame);
+      color: var(--dark);
+      font-weight: 700;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.15rem;
+      margin-bottom: 1rem;
+    }
+    h2 { margin: 1.4rem 0 0.5rem; font-size: 1.15rem; color: var(--dark); }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    a { color: var(--link); }
+    ul { padding-left: 1.2rem; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .hidden { display: none; }
+    @media (max-width: 520px) {
+      .lang { width: 100%; margin-left: 0; }
+      header { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="flakë Flaming F">
+        <path fill="#FF7433" d="M22 91 L22 18 L68 18 L68 33 L41 33 L41 49 L63 49 L63 66 L41 66 L41 91Z"/>
+        <path fill="#FFCB80" d="M48 18 L72 2 L68 33 Z"/>
+        <circle fill="#FF7433" cx="65" cy="83" r="8"/>
+      </svg>
+      <div class="brand-block">
+        <h1>flakë<span class="dot">.</span></h1>
+        <p class="tagline">Ndiz pasionin per programim.</p>
+      </div>
+      <nav class="lang" aria-label="Language">
+        <button type="button" id="btn-sq" aria-current="true">Shqip</button>
+        <button type="button" id="btn-en">English</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sq" class="panel" lang="sq">
+        <h2>Politika e privatësisë</h2>
+        <p class="muted">Përditësuar: 18 dhjetor 2026 · Aplikacioni Android <code>com.flake.app</code> · Versioni 1.0.0 · Zhvilluesi: FDodaj</p>
+
+        <h2>Përmbledhje</h2>
+        <p>flakë. është aplikacion arsimor falas për të mësuar programim në shqip. Nuk ka reklama dhe nuk ka pagesa. Progresi i të nxënit ruhet <strong>lokalisht në pajisjen tënde</strong>. Nuk kërkohet llogari.</p>
+
+        <h2>Të dhëna që ruhen në pajisje</h2>
+        <ul>
+          <li>Progresi i mësimeve, kurseve dhe rrugëve të të nxënit</li>
+          <li>XP, flaka (streak), trofetë dhe historiku i praktikës</li>
+          <li>Përfundimi i hyrjes (onboarding)</li>
+          <li>Pamja / tema</li>
+          <li>Ora e njoftimeve ditore, nëse i aktivizon</li>
+        </ul>
+        <p>Këto të dhëna mbeten në pajisje, përveçse kur sistemi operativ i bën backup sipas cilësimeve të tua.</p>
+
+        <h2>Çfarë nuk mblidhet jashtë pajisjes</h2>
+        <p>Në versionin 1.0.0, aplikacioni nuk kërkon hyrje, nuk përfshin SDK analitike apo raportim aksidentesh që ngarkon të dhëna, nuk përdor ID reklamash, nuk përpunon pagesa dhe nuk ngarkon progresin e të nxënit në një server të flakë. (Nuk ka backend të flakë. në këtë version.)</p>
+
+        <h2>Rrjeti</h2>
+        <p>Përvoja e të nxënit është e menduar për përdorim <strong>offline</strong>, me përmbajtje të paketuar në aplikacion. Leja e internetit mund të jetë e pranishme vetëm në ndërtime zhvillimi (debug/profile).</p>
+
+        <h2>Lejet</h2>
+        <ul>
+          <li><strong>Njoftimet</strong> (opsionale): vetëm nëse aktivizon rikujtesat ditore</li>
+          <li><strong>RECEIVE_BOOT_COMPLETED</strong>: për të rivendosur njoftimet pas rindezjes së pajisjes, kur njoftimet janë të ndezura</li>
+        </ul>
+
+        <h2>Palë të treta</h2>
+        <p>Nuk ka SDK të reklamave, të pagesave apo të analitikës në versionin 1.0.0. Bibliotekat kryesore (Flutter dhe komponentët lokalë) ekzekutohen në pajisje.</p>
+
+        <h2>Ndarja dhe shitja e të dhënave</h2>
+        <p>Ne nuk shesim të dhëna personale. Aplikacioni nuk ngarkon progresin tënd te flakë. në këtë version.</p>
+
+        <h2>Ruajtja dhe fshirja</h2>
+        <p>Të dhënat lokale mbeten derisa të pastrosh hapësirën e aplikacionit ose ta çinstalosh. Çinstalimi zakonisht heq bazën lokale në Android.</p>
+
+        <h2>Kontakt</h2>
+        <p>Mbështetje dhe privatësi: <a href="mailto:flake.learn@gmail.com">flake.learn@gmail.com</a></p>
+
+        <h2>Ndryshimet</h2>
+        <p>Mund ta përditësojmë këtë politikë. Data e përditësimit do të ndryshojë. Ndryshimet materiale do të pasqyrohen në këtë faqe dhe në Google Play sipas kërkesave.</p>
+      </section>
+
+      <section id="en" class="panel hidden" lang="en">
+        <h2>Privacy Policy</h2>
+        <p class="muted">Last updated: 18 December 2026 · Android app <code>com.flake.app</code> · Version 1.0.0 · Developer: FDodaj</p>
+
+        <h2>Summary</h2>
+        <p>flakë. is a free educational app for learning programming in Albanian. It has no advertisements and no in-app payments. Learning progress is stored <strong>locally on your device</strong>. No account is required.</p>
+
+        <h2>Information stored on the device</h2>
+        <ul>
+          <li>Lesson, course, and learning-path progress</li>
+          <li>XP, streaks, achievements, and practice history</li>
+          <li>Onboarding completion</li>
+          <li>Theme / appearance</li>
+          <li>Optional daily reminder time, if you enable notifications</li>
+        </ul>
+        <p>This information stays on the device unless your operating system backs up app data according to your device settings.</p>
+
+        <h2>Information we do not collect off the device</h2>
+        <p>In version 1.0.0, the app does not require login, does not include analytics or crash-reporting SDKs that upload diagnostics, does not use advertising identifiers, does not process payments, and does not upload learning progress to a flakë. server (there is no flakë. backend in this release).</p>
+
+        <h2>Network communication</h2>
+        <p>The learning experience is designed to work <strong>offline</strong> with bundled curriculum. Internet permission may appear only in debug/profile development builds.</p>
+
+        <h2>Permissions</h2>
+        <ul>
+          <li><strong>Notifications</strong> (optional): only if you enable daily reminders</li>
+          <li><strong>RECEIVE_BOOT_COMPLETED</strong>: to restore scheduled reminders after reboot when reminders are enabled</li>
+        </ul>
+
+        <h2>Third parties</h2>
+        <p>No advertising, payment, or analytics SDKs are integrated in version 1.0.0. Core libraries (Flutter and on-device components) run locally.</p>
+
+        <h2>Sharing and sale</h2>
+        <p>We do not sell personal data. The app does not upload your learning progress to flakë. in this release.</p>
+
+        <h2>Retention and deletion</h2>
+        <p>Local data remains until you clear the app’s storage or uninstall the app. Uninstalling typically removes the local database on Android.</p>
+
+        <h2>Contact</h2>
+        <p>Support and privacy: <a href="mailto:flake.learn@gmail.com">flake.learn@gmail.com</a></p>
+
+        <h2>Changes</h2>
+        <p>We may update this policy. The last-updated date will change. Material changes will be reflected on this page and in Google Play as required.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>flakë. · FDodaj · <a href="mailto:flake.learn@gmail.com">flake.learn@gmail.com</a></p>
+      <p class="muted">This page has no tracking scripts and no external dependencies.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var sq = document.getElementById('sq');
+      var en = document.getElementById('en');
+      var btnSq = document.getElementById('btn-sq');
+      var btnEn = document.getElementById('btn-en');
+      function show(lang) {
+        var isSq = lang === 'sq';
+        sq.classList.toggle('hidden', !isSq);
+        en.classList.toggle('hidden', isSq);
+        btnSq.setAttribute('aria-current', isSq ? 'true' : 'false');
+        btnEn.setAttribute('aria-current', isSq ? 'false' : 'true');
+        document.documentElement.lang = lang;
+      }
+      btnSq.addEventListener('click', function () { show('sq'); });
+      btnEn.addEventListener('click', function () { show('en'); });
+    })();
+  </script>
+</body>
+</html>
